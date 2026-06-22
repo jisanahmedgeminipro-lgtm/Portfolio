@@ -1,0 +1,51 @@
+/* =========================================================================
+   theme.css — Dark / Light Theme Variables
+   ========================================================================= */
+
+/* === DARK THEME (default) === */
+:root,
+[data-theme="dark"] {
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --card: #1a1a1a;
+  --card-hover: #1f1f1f;
+  --accent: #00bcd4;
+  --accent-rgb: 0, 188, 212;
+  --accent2: #7c3aed;
+  --accent2-rgb: 124, 58, 237;
+  --text: #ffffff;
+  --subtext: #888888;
+  --border: #222222;
+
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --shadow: rgba(0, 0, 0, 0.5);
+  --nav-bg: rgba(10, 10, 10, 0.65);
+  --gradient: linear-gradient(135deg, var(--accent), var(--accent2));
+}
+
+/* === LIGHT THEME === */
+[data-theme="light"] {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-hover: #f0f2f5;
+  --accent: #0097a7;
+  --accent-rgb: 0, 151, 167;
+  --accent2: #7c3aed;
+  --accent2-rgb: 124, 58, 237;
+  --text: #111111;
+  --subtext: #555555;
+  --border: #e2e6ea;
+
+  --glass-bg: rgba(0, 0, 0, 0.03);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --shadow: rgba(0, 0, 0, 0.12);
+  --nav-bg: rgba(248, 249, 250, 0.75);
+  --gradient: linear-gradient(135deg, var(--accent), var(--accent2));
+}
+
+/* === SMOOTH THEME TRANSITION === */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}

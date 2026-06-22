@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- === SEO / META === -->
+  <title>MD Jisan Ahmed | CSE Student & Backend Developer</title>
+  <meta name="description" content="Portfolio of MD Jisan Ahmed (Jisu) - CSE Student at Southeast University, Backend Developer, UI/UX Designer, and 2x Football Champion." />
+  <meta name="author" content="MD Jisan Ahmed" />
+  <meta name="keywords" content="MD Jisan Ahmed, Jisu, CSE Student, Backend Developer, Southeast University, Web Developer, Portfolio, Dhaka" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MD Jisan Ahmed | CSE Student & Backend Developer" />
+  <meta property="og:description" content="Building the web, one line of code at a time." />
+  <meta property="og:image" content="#" />
+
+  <!-- === GOOGLE FONTS (Poppins) === -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- === FONT AWESOME 6 === -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- === STYLES === -->
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- === CUSTOM CURSOR === -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- === SCROLL PROGRESS BAR === -->
+  <div id="progress-bar"></div>
+
+  <!-- === LOADING SCREEN === -->
+  <div id="loader">
+    <div class="loader-logo"></div>
+    <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
+    <div class="loader-percent">0%</div>
+  </div>
+
+  <!-- === NAVBAR === -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">&lt; Jisan <span class="caret">/&gt;</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button id="theme-toggle" title="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+        <a href="cv.html" target="_blank" class="nav-cv"><i class="fa-solid fa-download"></i> CV</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====================================================================
+       SECTION 1 — HERO
+  ===================================================================== -->
+  <section id="hero">
+    <canvas id="particles"></canvas>
+    <div class="container hero-grid">
+      <!-- left -->
+      <div class="hero-text">
+        <span class="hero-tag reveal">👋 Hello, I'm</span>
+        <h1 class="hero-name gradient-text reveal d1">MD Jisan Ahmed</h1>
+        <div class="hero-typing reveal d2"><span id="typed-role"></span><span class="caret"></span></div>
+        <p class="hero-bio reveal d3">Building the web, one line of code at a time.</p>
+
+        <div class="hero-btns reveal d3">
+          <a href="#projects" class="btn btn-primary"><span class="btn-text">Explore My Work</span> <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="cv.html" target="_blank" class="btn btn-outline"><span class="btn-text">Download CV</span> <i class="fa-solid fa-file-lines"></i></a>
+        </div>
+
+        <div class="social-row reveal d4">
+          <a href="https://github.com/xisandurjoy" target="_blank" class="gh" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="li" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/xisandurjoyy/" target="_blank" class="fb" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/xisan_durjoy/?hl=en" target="_blank" class="ig" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:mdjisanahmeddorjoy@gmail.com" class="em" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- right -->
+      <div class="hero-visual reveal from-right d2">
+        <div class="profile-glow"></div>
+        <div class="profile-ring">
+          <div class="profile-img">JA</div>
+        </div>
+        <span class="float-badge b1">CSE 🎓</span>
+        <span class="float-badge b2">Football ⚽</span>
+        <span class="float-badge b3">Code 💻</span>
+        <span class="float-badge b4">2x Champ 🏆</span>
+      </div>
+    </div>
+
+    <!-- scroll indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <div class="mouse"><span></span></div>
+    </a>
+  </section>
+
+  <!-- ====================================================================
+       SECTION 2 — ABOUT
+  ===================================================================== -->
+  <section id="about">
+    <div class="container">
+      <span class="section-tag reveal">// 01 — About Me</span>
+
+      <div class="about-grid">
+        <!-- profile card -->
+        <div class="profile-card reveal from-left">
+          <div class="pc-img">JA</div>
+          <h3>MD Jisan Ahmed</h3>
+          <p class="pc-role">Backend Developer</p>
+          <span class="uni-badge">🎓 Southeast University</span>
+          <div><span class="status-badge">🟢 Open to Opportunities</span></div>
+          <div class="fun-tags">
+            <span>⚽ Football</span>
+            <span>💻 Coder</span>
+            <span>🎨 Designer</span>
+            <span>☕ Coffee Lover</span>
+          </div>
+        </div>
+
+        <!-- text content -->
+        <div class="about-content reveal from-right">
+          <h3>Who Am I?</h3>
+          <p>
+            I'm a 3rd year CSE student at Southeast University, known to friends as <strong>Jisu</strong>.
+            I love turning ideas into working software and exploring backend systems, clean UI design, and
+            problem solving. Off the screen, I'm a part-time footballer and a 2x champion who brings the same
+            teamwork and discipline into every project I build.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-card"><div class="stat-num"><span data-count="1" data-suffix="+">0</span></div><div class="stat-label">Years Coding</div></div>
+            <div class="stat-card"><div class="stat-num"><span data-count="1">0</span></div><div class="stat-label">Project Completed</div></div>
+            <div class="stat-card"><div class="stat-num"><span data-count="2">0</span></div><div class="stat-label">Championships</div></div>
+            <div class="stat-card"><div class="stat-num"><span data-count="9">0</span></div><div class="stat-label">Semesters</div></div>
+          </div>
+
+          <a href="cv.html" target="_blank" class="btn btn-primary"><span class="btn-text">Download CV</span> <i class="fa-solid fa-file-lines"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SECTION 3 — SKILLS
+  ===================================================================== -->
+  <section id="skills">
+    <div class="container">
+      <span class="section-tag reveal">// 02 — Skills & Tools</span>
+      <h2 class="section-heading reveal d1">My <span class="gradient-text">Skills</span></h2>
+    </div>
+
+    <!-- infinite marquee ticker -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span><i class="fa-solid fa-c"></i>C</span>
+        <span>C++</span>
+        <span>Java</span>
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Figma</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+        <!-- duplicate for seamless loop -->
+        <span><i class="fa-solid fa-c"></i>C</span>
+        <span>C++</span>
+        <span>Java</span>
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Figma</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="skills-grid">
+        <!-- Card 1: Programming Languages -->
+        <div class="skill-card reveal" data-tilt>
+          <h3><i class="fa-solid fa-code"></i> Programming Languages</h3>
+          <div class="rings">
+            <!-- ring template; data-value drives the animation -->
+            <div class="ring" data-value="85"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">C</div></div>
+            <div class="ring" data-value="80"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">C++</div></div>
+            <div class="ring" data-value="75"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">Java</div></div>
+            <div class="ring" data-value="78"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">Python</div></div>
+            <div class="ring" data-value="82"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">JavaScript</div></div>
+          </div>
+        </div>
+
+        <!-- Card 2: Frontend & Design -->
+        <div class="skill-card reveal d1" data-tilt>
+          <h3><i class="fa-solid fa-palette"></i> Frontend & Design</h3>
+          <div class="rings">
+            <div class="ring" data-value="90"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">HTML</div></div>
+            <div class="ring" data-value="85"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">CSS</div></div>
+            <div class="ring" data-value="70"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">Figma</div></div>
+          </div>
+        </div>
+
+        <!-- Card 3: Tools & Environment -->
+        <div class="skill-card reveal d2" data-tilt>
+          <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Environment</h3>
+          <div class="rings">
+            <div class="ring" data-value="80"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">Git</div></div>
+            <div class="ring" data-value="82"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">GitHub</div></div>
+            <div class="ring" data-value="95"><svg width="90" height="90"><circle class="ring-bg" cx="45" cy="45" r="36"></circle><circle class="ring-fill" cx="45" cy="45" r="36"></circle></svg><div class="ring-percent">0%</div><div class="ring-label">VS Code</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- currently learning -->
+      <div class="learning reveal">
+        <h4>🚀 Currently Learning</h4>
+        <div class="learning-badges">
+          <span class="shimmer-badge">React.js</span>
+          <span class="shimmer-badge">Node.js</span>
+          <span class="shimmer-badge">Django</span>
+          <span class="shimmer-badge">MongoDB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SECTION 4 — PROJECTS
+  ===================================================================== -->
+  <section id="projects">
+    <div class="container">
+      <span class="section-tag reveal">// 03 — Projects</span>
+      <h2 class="section-heading reveal d1">My <span class="gradient-text">Projects</span></h2>
+
+      <!-- filter buttons -->
+      <div class="filter-btns reveal d1">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="soon">Coming Soon</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Card 1: Event Management System -->
+        <div class="project-card reveal" data-category="web" data-tilt>
+          <div class="project-thumb">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span class="status">Completed ✅</span>
+          </div>
+          <div class="project-body">
+            <h3>Event Management System</h3>
+            <p>A full-featured web application to create, manage, and organize events with a user-friendly interface.</p>
+            <div class="tech-badges"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-meta"><span><i class="fa-solid fa-user"></i> Solo Project</span><span><i class="fa-solid fa-calendar"></i> 2024</span></div>
+            <div class="project-links">
+              <a href="#" class="pl-demo"><i class="fa-solid fa-rocket"></i> Live Demo</a>
+              <a href="#" class="pl-gh"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Coming Soon -->
+        <div class="project-card locked reveal d1" data-category="soon">
+          <div class="project-thumb"><i class="fa-solid fa-lock"></i></div>
+          <div class="project-body">
+            <span class="locked-tag">🔒 In Development</span>
+            <h3>Project #2</h3>
+            <p>Something exciting is being built. Stay tuned!</p>
+            <div class="building-bar"><div></div></div>
+            <p style="margin-top:10px;font-size:0.8rem;">Building...</p>
+          </div>
+        </div>
+
+        <!-- Card 3: Coming Soon -->
+        <div class="project-card locked reveal d2" data-category="soon">
+          <div class="project-thumb"><i class="fa-solid fa-lock"></i></div>
+          <div class="project-body">
+            <span class="locked-tag">🔒 In Development</span>
+            <h3>Project #3</h3>
+            <p>Another project is in the pipeline. Coming soon!</p>
+            <div class="building-bar"><div></div></div>
+            <p style="margin-top:10px;font-size:0.8rem;">Building...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-all reveal">
+        <a href="https://github.com/xisandurjoy" target="_blank" class="btn btn-outline"><span class="btn-text">View All on GitHub</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SECTION 5 — ACHIEVEMENTS
+  ===================================================================== -->
+  <section id="achievements">
+    <div class="container">
+      <span class="section-tag reveal">// 04 — Achievements</span>
+
+      <!-- trophy counter -->
+      <div class="trophy-counter reveal d1">
+        <div class="big gradient-text">🏆 <span data-count="3">0</span> Championships Won</div>
+        <p>On the field and in the game</p>
+      </div>
+
+      <!-- timeline -->
+      <div class="timeline">
+        <div class="tl-item left reveal from-left">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-icon">🥇</div>
+            <h3>Intra-Department Football Champion</h3>
+            <p>Won 2 consecutive times — Southeast University, CSE Department.</p>
+            <span class="tl-badge">2x Winner</span>
+          </div>
+        </div>
+
+        <div class="tl-item right reveal from-right">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-icon">🥇</div>
+            <h3>Intra-University Football Champion</h3>
+            <p>University-wide tournament winner — Southeast University.</p>
+            <span class="tl-badge">Champion</span>
+          </div>
+        </div>
+
+        <div class="tl-item left reveal from-left">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-icon">⚽</div>
+            <h3>University Central Football Team</h3>
+            <p>Active player in the official university team, representing Southeast University.</p>
+            <span class="tl-badge">Active Player</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SECTION 6 — CONTACT
+  ===================================================================== -->
+  <section id="contact">
+    <div class="container">
+      <span class="section-tag reveal" style="display:block;text-align:center;">// 05 — Contact</span>
+      <div class="contact-head reveal d1">
+        <h2>Let's Work <span class="gradient-text">Together</span></h2>
+        <p>Have a project in mind? Let's talk.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- info cards -->
+        <div class="contact-cards reveal from-left">
+          <div class="info-card" id="copy-email" data-email="mdjisanahmeddorjoy@gmail.com" title="Click to copy">
+            <i class="fa-solid fa-envelope"></i>
+            <div><div class="ic-label">Email (click to copy)</div><div class="ic-value">mdjisanahmeddorjoy@gmail.com</div></div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><div class="ic-label">Location</div><div class="ic-value">Dhaka, Bangladesh</div></div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-circle-check"></i>
+            <div><div class="ic-label">Status</div><div class="ic-value">🟢 Available for Projects</div></div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/xisandurjoy" target="_blank" class="gh social" title="GitHub" style="width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--border);transition:.3s;"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="li social" title="LinkedIn" style="width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--border);transition:.3s;"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/xisandurjoyy/" target="_blank" class="fb social" title="Facebook" style="width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--border);transition:.3s;"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/xisan_durjoy/?hl=en" target="_blank" class="ig social" title="Instagram" style="width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--border);transition:.3s;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:mdjisanahmeddorjoy@gmail.com" class="em social" title="Email" style="width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--border);transition:.3s;"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- contact form -->
+        <form class="contact-form reveal from-right" id="contact-form">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <input type="text" name="subject" placeholder="Subject" required />
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <span class="spinner"></span><span class="btn-text">Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="form-success"><i class="fa-solid fa-circle-check"></i> Thanks! Your message has been sent successfully.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- === FOOTER === -->
+  <footer>
+    <div class="container">
+      <div class="foot-socials">
+        <a href="https://github.com/xisandurjoy" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/xisandurjoyy/" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/xisan_durjoy/?hl=en" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:mdjisanahmeddorjoy@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p>Designed &amp; Built by <strong>MD Jisan Ahmed</strong> with <span class="heart">&hearts;</span></p>
+      <p>&copy; 2024 MD Jisan Ahmed. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- === BACK TO TOP === -->
+  <button id="back-to-top" title="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- === CONFETTI CANVAS === -->
+  <canvas id="confetti"></canvas>
+
+  <!-- === TOAST === -->
+  <div class="toast" id="toast"></div>
+
+  <!-- === SCRIPTS === -->
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

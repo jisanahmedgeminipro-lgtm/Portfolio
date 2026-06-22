@@ -1,0 +1,162 @@
+/* =========================================================================
+   cv.css — CV / Resume Styles (A4, print-ready, ATS-friendly)
+   ========================================================================= */
+
+/* === RESET === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --cv-accent: #00bcd4;
+  --cv-dark: #1a1a1a;
+  --cv-text: #2b2b2b;
+  --cv-sub: #666666;
+  --cv-border: #e2e6ea;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #d9dde1;
+  color: var(--cv-text);
+  line-height: 1.55;
+  padding: 30px 15px;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* === A4 PAGE === */
+@page { size: A4; margin: 15mm; }
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 32% 68%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+/* === DOWNLOAD AS PDF BUTTON === */
+#pdf-btn {
+  position: fixed;
+  top: 24px; right: 24px;
+  background: var(--cv-accent);
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 50px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 188, 212, 0.45);
+  transition: transform 0.25s, box-shadow 0.25s;
+  z-index: 999;
+}
+#pdf-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(0, 188, 212, 0.55); }
+
+/* =========================================================================
+   LEFT COLUMN (dark)
+   ========================================================================= */
+.left {
+  background: var(--cv-dark);
+  color: #e8eaed;
+  padding: 36px 26px;
+}
+.cv-photo {
+  width: 120px; height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 18px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.6rem; font-weight: 700; color: #fff;
+  background: linear-gradient(135deg, var(--cv-accent), #0097a7);
+  border: 4px solid rgba(255, 255, 255, 0.12);
+}
+.left .cv-name { text-align: center; font-size: 1.3rem; font-weight: 700; }
+.left .cv-role { text-align: center; font-size: 0.82rem; color: var(--cv-accent); margin-bottom: 18px; }
+
+.left-section { margin-bottom: 24px; }
+.left-section h3 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: var(--cv-accent);
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.contact-line {
+  display: flex; align-items: flex-start; gap: 10px;
+  margin-bottom: 11px;
+  font-size: 0.78rem;
+  word-break: break-word;
+}
+.contact-line i { color: var(--cv-accent); width: 16px; text-align: center; margin-top: 3px; }
+.contact-line a { color: #e8eaed; text-decoration: none; }
+
+.tag-group { margin-bottom: 12px; }
+.tag-group .tg-label { font-size: 0.72rem; color: #b5bac0; margin-bottom: 6px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+  background: rgba(0, 188, 212, 0.15);
+  color: var(--cv-accent);
+  padding: 4px 10px;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.lang-item { font-size: 0.8rem; margin-bottom: 7px; }
+.lang-item span { display: block; color: #b5bac0; font-size: 0.72rem; }
+
+/* =========================================================================
+   RIGHT COLUMN (white)
+   ========================================================================= */
+.right { padding: 36px 34px; }
+
+.cv-header { margin-bottom: 26px; }
+.cv-header h1 { font-size: 2.1rem; font-weight: 700; color: var(--cv-dark); }
+.cv-header .role { font-size: 0.92rem; color: var(--cv-sub); font-weight: 500; }
+.cv-header .divider { width: 70px; height: 4px; background: var(--cv-accent); border-radius: 4px; margin-top: 12px; }
+
+.right-section { margin-bottom: 24px; }
+.right-section h2 {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+  color: var(--cv-dark);
+  margin-bottom: 14px;
+  padding-left: 12px;
+  border-left: 4px solid var(--cv-accent); /* thin cyan left border */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.right-section h2 i { color: var(--cv-accent); font-size: 0.9rem; }
+
+.entry { margin-bottom: 15px; }
+.entry h4 { font-size: 0.9rem; font-weight: 600; color: var(--cv-dark); }
+.entry .meta { font-size: 0.76rem; color: var(--cv-accent); font-weight: 500; margin-bottom: 4px; }
+.entry p, .entry li { font-size: 0.81rem; color: var(--cv-sub); font-weight: 300; }
+.entry ul { list-style: none; }
+.entry ul li { position: relative; padding-left: 14px; margin-bottom: 3px; }
+.entry ul li::before { content: '▹'; position: absolute; left: 0; color: var(--cv-accent); }
+.entry a { color: var(--cv-accent); text-decoration: none; }
+
+.ach-list li { font-size: 0.82rem; color: var(--cv-text); margin-bottom: 8px; list-style: none; }
+
+/* =========================================================================
+   PRINT
+   ========================================================================= */
+@media print {
+  body { background: #fff; padding: 0; }
+  #pdf-btn { display: none !important; }
+  .page { box-shadow: none; width: 100%; min-height: 100vh; margin: 0; }
+}
+
+/* === SMALL SCREEN FALLBACK === */
+@media (max-width: 760px) {
+  .page { grid-template-columns: 1fr; width: 100%; }
+}
