@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MD Jisan Ahmed — CV</title>
+  <meta name="description" content="Curriculum Vitae of MD Jisan Ahmed - Computer Science Student & Frontend Developer." />
+
+  <!-- ============ GOOGLE FONTS (Poppins) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ============ FONT AWESOME 6 ============ -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    /* ===================================================================
+       DESIGN TOKENS
+    =================================================================== */
+    :root {
+      --accent: #00bcd4;
+      --dark: #1a1a1a;
+      --text: #2b2b2b;
+      --subtext: #666666;
+      --light: #f4f6f8;
+      --border: #e2e6ea;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #d9dde1;
+      color: var(--text);
+      line-height: 1.55;
+      padding: 30px 15px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* ===================================================================
+       A4 PAGE SETUP
+    =================================================================== */
+    @page { size: A4; margin: 0; }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: #fff;
+      display: grid;
+      grid-template-columns: 32% 68%;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
+      overflow: hidden;
+    }
+
+    /* ===================================================================
+       SAVE AS PDF BUTTON (hidden on print)
+    =================================================================== */
+    #pdf-btn {
+      position: fixed;
+      top: 24px; right: 24px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 50px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0, 188, 212, 0.45);
+      transition: transform 0.25s, box-shadow 0.25s;
+      z-index: 999;
+    }
+    #pdf-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(0, 188, 212, 0.55); }
+
+    /* ===================================================================
+       LEFT COLUMN
+    =================================================================== */
+    .left {
+      background: var(--dark);
+      color: #e8eaed;
+      padding: 36px 26px;
+    }
+
+    /* profile photo placeholder */
+    .photo {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(135deg, var(--accent), #0097a7);
+      border: 4px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .left-section { margin-bottom: 28px; }
+    .left-section h3 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    /* contact items */
+    .contact-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 0.8rem;
+      word-break: break-word;
+    }
+    .contact-line i { color: var(--accent); width: 16px; text-align: center; margin-top: 3px; }
+    .contact-line a { color: #e8eaed; text-decoration: none; }
+    .contact-line a:hover { color: var(--accent); }
+
+    /* skill tags */
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      background: rgba(0, 188, 212, 0.15);
+      color: var(--accent);
+      padding: 4px 11px;
+      border-radius: 50px;
+      font-size: 0.72rem;
+      font-weight: 500;
+    }
+
+    .learning-item { font-size: 0.8rem; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+    .learning-item i { color: var(--accent); }
+
+    .lang-item { font-size: 0.8rem; margin-bottom: 8px; }
+    .lang-item span { display: block; color: #b5bac0; font-size: 0.72rem; }
+
+    /* ===================================================================
+       RIGHT COLUMN
+    =================================================================== */
+    .right { padding: 36px 34px; }
+
+    /* header */
+    .cv-header { margin-bottom: 26px; }
+    .cv-header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--dark);
+      letter-spacing: 0.5px;
+    }
+    .cv-header .role {
+      font-size: 0.95rem;
+      color: var(--subtext);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+    .cv-header .divider {
+      width: 70px; height: 4px;
+      background: var(--accent);
+      border-radius: 4px;
+      margin-top: 12px;
+    }
+
+    /* right sections */
+    .right-section { margin-bottom: 26px; }
+    .right-section h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .right-section h2 i { font-size: 0.95rem; }
+
+    /* entry block */
+    .entry { margin-bottom: 16px; padding-left: 16px; border-left: 2px solid var(--border); }
+    .entry h4 { font-size: 0.92rem; font-weight: 600; color: var(--dark); }
+    .entry .meta { font-size: 0.78rem; color: var(--accent); font-weight: 500; margin-bottom: 4px; }
+    .entry p, .entry li { font-size: 0.82rem; color: var(--subtext); font-weight: 300; }
+    .entry ul { list-style: none; }
+    .entry ul li { position: relative; padding-left: 14px; margin-bottom: 3px; }
+    .entry ul li::before { content: '▹'; position: absolute; left: 0; color: var(--accent); }
+    .entry a { color: var(--accent); text-decoration: none; }
+
+    .ach-list li {
+      font-size: 0.84rem;
+      color: var(--text);
+      margin-bottom: 9px;
+      list-style: none;
+    }
+
+    /* ===================================================================
+       PRINT STYLES
+    =================================================================== */
+    @media print {
+      body { background: #fff; padding: 0; }
+      #pdf-btn { display: none !important; }
+      .page { box-shadow: none; width: 100%; min-height: 100vh; margin: 0; }
+    }
+
+    /* small screen fallback */
+    @media (max-width: 760px) {
+      .page { grid-template-columns: 1fr; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ SAVE AS PDF BUTTON ============ -->
+  <button id="pdf-btn" onclick="window.print()"><i class="fa-solid fa-download"></i> Save as PDF</button>
+
+  <div class="page">
+
+    <!-- ============================================================
+         LEFT COLUMN (30%)
+    ============================================================ -->
+    <aside class="left">
+      <!-- profile photo placeholder -->
+      <div class="photo">JA</div>
+
+      <!-- CONTACT -->
+      <div class="left-section">
+        <h3>Contact</h3>
+        <div class="contact-line"><i class="fa-solid fa-envelope"></i><a href="mailto:mdjisanahmeddorjoy@gmail.com">mdjisanahmeddorjoy@gmail.com</a></div>
+        <div class="contact-line"><i class="fa-solid fa-phone"></i><span>+880 XXXXXXXXXX</span></div>
+        <div class="contact-line"><i class="fa-brands fa-github"></i><a href="#">github.com/jisanahmed</a></div>
+        <div class="contact-line"><i class="fa-brands fa-linkedin"></i><a href="#">linkedin.com/in/jisanahmed</a></div>
+        <div class="contact-line"><i class="fa-solid fa-location-dot"></i><span>Dhaka, Bangladesh</span></div>
+      </div>
+
+      <!-- SKILLS -->
+      <div class="left-section">
+        <h3>Skills</h3>
+        <div class="tags">
+          <span class="tag">C</span>
+          <span class="tag">C++</span>
+          <span class="tag">Java</span>
+          <span class="tag">Python</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">VS Code</span>
+        </div>
+      </div>
+
+      <!-- CURRENTLY LEARNING -->
+      <div class="left-section">
+        <h3>Currently Learning</h3>
+        <div class="learning-item"><i class="fa-brands fa-react"></i> React</div>
+        <div class="learning-item"><i class="fa-solid fa-server"></i> Django</div>
+      </div>
+
+      <!-- LANGUAGES -->
+      <div class="left-section">
+        <h3>Languages</h3>
+        <div class="lang-item">Bangla <span>Native</span></div>
+        <div class="lang-item">English <span>Professional</span></div>
+      </div>
+    </aside>
+
+    <!-- ============================================================
+         RIGHT COLUMN (70%)
+    ============================================================ -->
+    <main class="right">
+      <!-- HEADER -->
+      <header class="cv-header">
+        <h1>MD Jisan Ahmed</h1>
+        <p class="role">Computer Science Student | Frontend Developer</p>
+        <div class="divider"></div>
+      </header>
+
+      <!-- PROFILE / SUMMARY -->
+      <section class="right-section">
+        <h2><i class="fa-solid fa-user"></i> Profile</h2>
+        <p style="font-size:0.84rem;color:var(--subtext);font-weight:300;">
+          Motivated 3rd-year CSE student at Southeast University with a passion for frontend
+          development and problem solving. Active football player and 3x champion who brings
+          teamwork and dedication to every project.
+        </p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="right-section">
+        <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <div class="entry">
+          <h4>B.Sc in Computer Science & Engineering</h4>
+          <div class="meta">Southeast University &bull; 2022 – Present (Running)</div>
+        </div>
+        <div class="entry">
+          <h4>Higher Secondary Certificate (HSC)</h4>
+          <div class="meta">College Name &bull; Year</div>
+        </div>
+        <div class="entry">
+          <h4>Secondary School Certificate (SSC)</h4>
+          <div class="meta">School Name &bull; Year</div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="right-section">
+        <h2><i class="fa-solid fa-code"></i> Projects</h2>
+        <div class="entry">
+          <h4>Event Management System</h4>
+          <div class="meta">HTML &bull; CSS &bull; JavaScript</div>
+          <ul>
+            <li>Web-based application to manage and organize events efficiently.</li>
+            <li>Features scheduling, registration and event tracking.</li>
+            <li>GitHub: <a href="#">github.com/jisanahmed/event-management</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section class="right-section">
+        <h2><i class="fa-solid fa-trophy"></i> Achievements</h2>
+        <ul class="ach-list">
+          <li>🥇 Intra-Department Football Champion (2x Winner)</li>
+          <li>🥇 Intra-University Football Champion (1x Winner)</li>
+          <li>⚽ Southeast University Central Football Team — Active Player</li>
+        </ul>
+      </section>
+
+      <!-- EXTRACURRICULAR -->
+      <section class="right-section">
+        <h2><i class="fa-solid fa-futbol"></i> Extracurricular</h2>
+        <ul class="ach-list">
+          <li>Active member of Southeast University Football Team.</li>
+          <li>Participated in university-level sports competitions.</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
